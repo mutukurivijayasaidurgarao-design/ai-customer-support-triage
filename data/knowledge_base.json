@@ -1,0 +1,93 @@
+[
+  {
+    "id": "KB001",
+    "category": "account_access",
+    "question": "How do I reset my password?",
+    "answer": "Go to the SuperDesk login page and click 'Forgot Password'. Enter your registered email address and follow the password reset instructions sent to your email."
+  },
+  {
+    "id": "KB002",
+    "category": "account_access",
+    "question": "I cannot log in to my account.",
+    "answer": "First verify that you are using the email address registered with SuperDesk. If your password is incorrect, use the 'Forgot Password' option. If you still cannot access your account, contact support."
+  },
+  {
+    "id": "KB003",
+    "category": "account_access",
+    "question": "How do I change my email address?",
+    "answer": "Open Account Settings, select Profile, and update your email address. You may be asked to verify the new email address."
+  },
+  {
+    "id": "KB004",
+    "category": "account_access",
+    "question": "How do I enable two-factor authentication?",
+    "answer": "Open Security Settings and enable two-factor authentication. Follow the instructions to connect your authentication application."
+  },
+  {
+    "id": "KB005",
+    "category": "billing",
+    "question": "Why was my payment declined?",
+    "answer": "A payment may be declined because of an incorrect card number, insufficient funds, an expired card, or a bank authorization issue. Verify your payment details and try again. If the problem continues, contact your bank or SuperDesk support."
+  },
+  {
+    "id": "KB006",
+    "category": "billing",
+    "question": "How can I change my subscription plan?",
+    "answer": "Go to Billing Settings and select Change Plan. Choose the plan you want and confirm the change. The updated plan will be reflected according to the billing terms."
+  },
+  {
+    "id": "KB007",
+    "category": "billing",
+    "question": "Where can I find my invoice?",
+    "answer": "Open Billing Settings and select Invoices. Your available invoices can be viewed and downloaded from this section."
+  },
+  {
+    "id": "KB008",
+    "category": "billing",
+    "question": "What payment methods are supported?",
+    "answer": "SuperDesk currently supports major credit and debit cards. Availability may depend on the billing region."
+  },
+  {
+    "id": "KB009",
+    "category": "billing",
+    "question": "Can I cancel my subscription?",
+    "answer": "Yes. Open Billing Settings, select Subscription, and choose Cancel Subscription. Review the cancellation information before confirming."
+  },
+  {
+    "id": "KB010",
+    "category": "technical",
+    "question": "The application is not loading. What should I do?",
+    "answer": "Check your internet connection and refresh the browser. If the issue continues, clear the browser cache or try another supported browser. Contact support if the problem persists."
+  },
+  {
+    "id": "KB011",
+    "category": "technical",
+    "question": "How do I report a technical problem?",
+    "answer": "Contact SuperDesk support and provide a description of the problem, the steps that caused it, and any relevant error message."
+  },
+  {
+    "id": "KB012",
+    "category": "technical",
+    "question": "Why is the dashboard loading slowly?",
+    "answer": "Slow dashboard performance can be caused by network conditions, browser issues, or temporary service load. Refresh the page and check your network connection. If the issue continues, contact support."
+  },
+  {
+    "id": "KB013",
+    "category": "technical",
+    "question": "Which browsers are supported?",
+    "answer": "SuperDesk is designed to work with modern versions of commonly used browsers such as Chrome, Edge, Firefox, and Safari."
+  },
+  {
+    "id": "KB014",
+    "category": "technical",
+    "question": "How do I contact technical support?",
+    "answer": "You can contact SuperDesk support through the support section of the application. Include relevant error messages and steps to reproduce the issue."
+  },
+
+{
+  "id": "KB016",
+  "category": "technical",
+  "question": "My application keeps crashing. What should I do?",
+  "answer": "First refresh the application and check your internet connection. If the application continues to crash, clear the browser cache and try another supported browser. If the problem persists, contact SuperDesk technical support and provide any error messages."
+}
+]

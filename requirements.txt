@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+streamlit
+openai
+python-dotenv
+scikit-learn
+pydantic
+pytest
+requests
